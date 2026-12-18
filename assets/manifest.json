@@ -1,0 +1,76 @@
+{
+  "game": "Starfall Void",
+  "version": "1.0",
+  "notes": "All art cropped/graded from brew theme-c concept art with PIL; no generated images. Faction ids in filenames: solari, threnody, veilborn, rustbound. Title keyart is a 2.1:1 panorama - use background-size:cover; portrait phones will centre-crop (Veilborn/Threnody), landscape shows all four factions.",
+  "totalBytes": 923634,
+  "files": [
+    {
+      "file": "title-keyart.jpg",
+      "bytes": 223938,
+      "width": 1600,
+      "height": 761,
+      "usage": "title background (title/lore/victory screens; cover-fit, top+bottom pre-darkened for title text and buttons)",
+      "source": "theme-c-factions.png full panorama"
+    },
+    {
+      "file": "faction-solari.jpg",
+      "bytes": 88135,
+      "width": 540,
+      "height": 720,
+      "usage": "faction select card portrait - Solari Compact (bottom pre-darkened for name/lore text)",
+      "source": "theme-c-factions.png crop",
+      "factionAccent": "#E8A33D"
+    },
+    {
+      "file": "faction-threnody.jpg",
+      "bytes": 86537,
+      "width": 540,
+      "height": 720,
+      "usage": "faction select card portrait - Threnody Swarm (bottom pre-darkened for name/lore text)",
+      "source": "theme-c-factions.png crop",
+      "factionAccent": "#9BE15D"
+    },
+    {
+      "file": "faction-veilborn.jpg",
+      "bytes": 85511,
+      "width": 540,
+      "height": 720,
+      "usage": "faction select card portrait - Veilborn (bottom pre-darkened for name/lore text)",
+      "source": "theme-c-factions.png crop",
+      "factionAccent": "#B79CFF"
+    },
+    {
+      "file": "faction-rustbound.jpg",
+      "bytes": 89703,
+      "width": 540,
+      "height": 720,
+      "usage": "faction select card portrait - Rustbound Freeholds (bottom pre-darkened for name/lore text)",
+      "source": "theme-c-factions.png crop",
+      "factionAccent": "#E06A3B"
+    },
+    {
+      "file": "feature-graphic.jpg",
+      "bytes": 137100,
+      "width": 1024,
+      "height": 500,
+      "usage": "store feature graphic 1024x500 with baked title + tagline",
+      "source": "theme-c-factions.png crop + text"
+    },
+    {
+      "file": "icon-512.png",
+      "bytes": 180111,
+      "width": 512,
+      "height": 512,
+      "usage": "app icon 512 (Play listing / launcher source)",
+      "source": "theme-c-map.png central Voidheart crystal crop"
+    },
+    {
+      "file": "icon-192.png",
+      "bytes": 32599,
+      "width": 192,
+      "height": 192,
+      "usage": "app icon 192 (launcher/PWA size)",
+      "source": "theme-c-map.png central Voidheart crystal crop"
+    }
+  ]
+}
